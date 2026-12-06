@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin-Library</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Library.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to my silly ver of the Odin-Library</h1>
+
+            <div class="add">
+                <button id="addBookBtn" type="button">
+                    <img src="Icons/add.png" alt="" aria-hidden="true">
+                    <span>Add Book</span>
+                </button>
+            </div>
+    </div>
+
+    <div id="bookGrid" class="book-grid" aria-live="polite"></div>
+
+    <div id="bookModal" class="modal" aria-hidden="true">
+        <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button id="closeModalBtn" class="close" type="button" aria-label="Close dialog">&times;</button>
+            <h2 id="modalTitle">Add a book</h2>
+            <form id="bookForm">
+                <label for="bookName">Book name</label>
+                <input id="bookName" name="name" type="text" required maxlength="120">
+
+                <label for="bookAuthor">Author</label>
+                <input id="bookAuthor" name="author" type="text" required maxlength="120">
+
+                <label for="bookDescription">Description</label>
+                <textarea id="bookDescription" name="description" rows="4" required maxlength="1000"></textarea>
+
+                <button class="submit-btn" type="submit">Add book</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
